@@ -14,3 +14,25 @@ Current cases:
 2) Leave empty and let the volunteer to write their name;
 3) Use hard-caded desktop script to write the name;
 
+Ideas:
+1) A group of programmers in wuhan2020 community has developed a system to handle their case;
+2) Based on this existing system, we plan to build an online system, which allows activity organizers to generate hundreds of volunteer certificates on the fly.
+
+Features planned in hackathon:
+
+For organizers:
+* Import customized certificate picture template;
+* [Direct] Import volunteer real names;
+* [Indirect] Import volunteer emails and notify volunteers to provide their real names;
+* Download generated certificates or send certificates to volunteers via email;
+
+For volunteers:
+* Fill the form to provide their real name;
+
+Technology Stack:
+* Frontend
+  * React app (Node.js)
+  * deployed to GitHub Pages
+* backend
+  * Flask app (Python)
+  * deployed to private server using nginx + wsgi
