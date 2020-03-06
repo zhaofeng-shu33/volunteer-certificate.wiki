@@ -14,3 +14,5 @@ How to implement admin check for the api "add new user"
 1. then read the configuration file using the function 'utils.py/get_org_config';
 
 1. Finally check it in the function `confirm_admin_token`.
+
+Import picture api: upload one image and write to `pic.png`.
