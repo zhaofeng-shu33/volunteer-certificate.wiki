@@ -6,3 +6,11 @@ So we should implement `save image` and `save image path` features.
 `save image`: do not save to `result.png`, save to `images/[token].png`.
 
 `save image path`: no need to tract the image path directly
+
+How to implement admin check for the api "add new user"
+
+1. First add a configuration key to `config/org.json.config`;
+
+1. then read the configuration file using the function 'utils.py/get_org_config';
+
+1. Finally check it in the function `confirm_admin_token`.
